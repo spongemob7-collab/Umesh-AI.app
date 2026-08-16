@@ -12,116 +12,43 @@ A modern AI chat application powered by NVIDIA Nemotron 3 Super.
 
 ## Quick Start (Easiest Way)
 
-### Option 1: Windows Batch File (Simplest)
-1. Download and unzip the app
-2. **Double-click** `start-umesh-ai.bat`
-3. Wait for the browser to open automatically
-4. Login with your email and start chatting!
+Umesh AI – Uncensored chat powered by NVIDIA Nemotron. Download ZIP → double-click start-umesh-ai.bat
 
-### Option 2: Node.js Launcher (Windows/Mac/Linux)
-```bash
-node start.js
-```
+You can get a free API key from:  
+[https://build.nvidia.com](https://build.nvidia.com)
 
-### Option 3: Manual Start
-```bash
-npm install
-npm start
-```
+---
 
-Then open **http://localhost:3000**
+## Features
 
-## Installation Requirements
+- Uncensored chat interface
+- Streaming responses
+- Clean dark theme
+- Runs fully offline (except the AI model)
+- No installation needed — just double-click the `.bat` file
 
-- **Node.js v16+** - [Download here](https://nodejs.org/)
-- **npm** (comes with Node.js)
-- **Modern web browser** (Chrome, Firefox, Safari, Edge)
+---
 
-## System Requirements
+## Requirements
 
-- Windows 10+ / macOS 10.12+ / Linux
-- 200MB disk space
-- 512MB RAM minimum
-- Internet connection (for NVIDIA API)
+- Windows 10 / 11
+- Node.js (only if the `.bat` asks for it)
+- NVIDIA API key
 
-## How to Use
-
-1. **Login/Signup**: Enter your email (one-time setup)
-2. **Chat**: Type your questions and get AI responses
-3. **History**: View all previous conversations in the left sidebar
-4. **New Chat**: Click "+ New Chat" to start a fresh conversation
-5. **Logout**: Click "Logout" in the sidebar when done
-
-## Environment Variables (Optional)
-
-Set your NVIDIA API key:
-```bash
-set NVIDIA_API_KEY=your_api_key_here
-```
-
-Or edit `server.js` to add your API key directly.
-
-## Project Structure
-
-```
-.
-├── start-umesh-ai.bat     # Windows launcher (double-click to run)
-├── start.js               # Node.js launcher (cross-platform)
-├── server.js              # Express server with API proxy
-├── index.HTML             # Chat interface (HTML + CSS + JS)
-├── package.json           # NPM configuration
-└── node_modules/          # Dependencies
-```
-
-## Technologies
-
-- **Frontend**: Vanilla JavaScript, HTML5, CSS3
-- **Backend**: Node.js, Express.js
-- **API**: NVIDIA Nemotron 3 Super
-- **Storage**: Browser LocalStorage
+---
 
 ## Troubleshooting
 
-**"Node.js not found"**
-- Download and install Node.js from https://nodejs.org/
+| Problem | Solution |
+|---------|----------|
+| Nothing happens when double-clicking | Right-click → Run as administrator |
+| Browser doesn’t open | Manually go to `http://localhost:3000` |
+| API key error | Make sure `.env` file has your correct key |
+| Port already in use | Close other apps using port 3000 |
 
-**"Port 3000 already in use"**
-```bash
-# Windows
-taskkill /FI "IMAGENAME eq node.exe" /F
+---
 
-# Mac/Linux
-pkill -f "node server.js"
-```
+## Credits
 
-**"API Key Error"**
-- Make sure you have a valid NVIDIA API key set in `server.js`
-
-**Server starts but page won't load**
-- Wait 2-3 seconds for the server to fully initialize
-- Refresh your browser (F5 or Cmd+R)
-- Check that http://localhost:3000 is accessible
-
-## Distribution
-
-### Share with Others:
-1. Create a folder with:
-   - `start-umesh-ai.bat` (Windows users)
-   - `start.js` (Mac/Linux users)
-   - All other files from this project
-   - `README.md` (instructions)
-
-2. Users can then:
-   - Extract the folder
-   - Double-click `start-umesh-ai.bat` (Windows)
-   - Or run `node start.js` (Mac/Linux)
-   - Or run `npm start`
-
-### Create Desktop Shortcut (Windows):
-1. Right-click `start-umesh-ai.bat`
-2. Send to → Desktop (create shortcut)
-3. Users can double-click shortcut to launch
-
-## License
-
+Powered by **NVIDIA Nemotron 3 Super 120B**
 ISC
