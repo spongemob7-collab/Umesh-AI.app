@@ -1,0 +1,78 @@
+UMESH AI - INSTALLATION & SETUP GUIDE
+=====================================
+
+PREREQUISITES:
+- Node.js v16 or higher (Download from https://nodejs.org/)
+- npm (comes with Node.js)
+- Modern web browser
+
+INSTALLATION STEPS:
+
+1. DOWNLOAD & EXTRACT
+   - Download the Umesh AI app
+   - Extract the folder to your desired location
+
+2. FIRST TIME SETUP (Choose ONE method):
+
+   METHOD A - Windows (Easiest):
+   ----------------------------
+   1. Double-click: start-umesh-ai.bat
+   2. Wait for browser to open
+   3. Done! Login with your email
+
+   METHOD B - Windows/Mac/Linux:
+   ----------------------------
+   1. Open Terminal/Command Prompt
+   2. Navigate to the app folder
+   3. Run: node start.js
+   4. Browser will open automatically
+
+   METHOD C - Manual:
+   ----------------
+   1. Open Terminal/Command Prompt
+   2. Navigate to the app folder
+   3. Run: npm install
+   4. Run: npm start
+   5. Open browser to: http://localhost:3000
+
+3. USAGE
+   - Enter your email to create account
+   - Start chatting with AI
+   - All conversations are saved automatically
+   - View chat history in left sidebar
+
+SUBSEQUENT RUNS:
+- Just double-click start-umesh-ai.bat (Windows)
+- Or run: node start.js
+- Or run: npm start
+
+TROUBLESHOOTING:
+
+Q: "Node.js not found"
+A: Install Node.js from https://nodejs.org/
+
+Q: "Port 3000 already in use"
+A: Close other programs using port 3000
+   Or run: taskkill /FI "IMAGENAME eq node.exe" /F
+
+Q: Browser doesn't open automatically
+A: Manually open http://localhost:3000
+
+Q: Can't connect to AI
+A: Check your internet connection and NVIDIA API key
+
+CREATING A DESKTOP SHORTCUT (Windows):
+1. Right-click on start-umesh-ai.bat
+2. Click: Send to → Desktop (create shortcut)
+3. Double-click shortcut to launch Umesh AI
+
+SHARE WITH OTHERS:
+- Send them the entire app folder
+- Include README.md and INSTALL.txt
+- They can follow the same steps
+
+SUPPORT:
+- Check README.md for more details
+- Visit: http://localhost:3000 for the app
+
+Happy chatting! 🚀
